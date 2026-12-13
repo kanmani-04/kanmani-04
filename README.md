@@ -13,6 +13,7 @@ I'm passionate about learning new technologies, improving my development skills,
 ## 💻 Technical Skills
 
 * **Programming Languages:** Java, Python, JavaScript
+* **Python Libraries:** Pandas 
 * **Frontend Development:** React.js, HTML, CSS
 * **Backend Development:** Django (Basics)
 * **Databases:** SQL, MySQL, PostgreSQL
